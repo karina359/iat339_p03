@@ -138,28 +138,46 @@ code {
 
 }
 
-/* navigation */
+/* ***************** navigation header ********************* */
 .main-nav{
   display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
 
-  /* wont allow me to align items */
-  align-content: flex-end;
-  justify-content: left;
-  gap: 1.5rem;
+  /* https://www.w3schools.com/tools/tool_css_glassmorphism.php */
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(19px) saturate(122%);
+  -webkit-backdrop-filter: blur(19px) saturate(122%);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 19px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
 
+  padding: 12px 24px;
+
+  position: sticky;
+  top: 2rem;
+  z-index: 100;
+  
+  width: 50%;
+  margin: 0 auto;
+  margin-top: 3rem;
 }
 
 .main-nav a{
-    font-family: America, sans-serif;
-    color: #050505;
-    text-decoration: none;
-    transition: color 0.5s ease;
+  font-family: America, sans-serif;
+  color: #050505;
+  text-decoration: none;
+  transition: color 0.5s ease;
+  
 }
 
 .main-nav a:hover, .main-nav a:focus {
     color: #2C54DA;
     text-decoration: underline;
 }
+
+/* ***************** navigation header ********************* */
 
 /* https://www.w3schools.com/css/css_background_image.asp */
 .landing{
@@ -278,11 +296,9 @@ footer{
 }
 
 
-
 /* 
   INTERACTIVE ELEMENTS -------------------
 */
-
 
 /* Styling for the navigation button */
 .button-nav {
@@ -339,8 +355,6 @@ footer{
   opacity: 0.3;
 
 }
-
-
 
 ol, ul{
   padding-left: 2rem;
