@@ -38,9 +38,7 @@ body {
 }
 
 section{
-
   margin-bottom: 4rem;
-
 }
 
 .element {
@@ -113,6 +111,9 @@ img {
   object-fit: contain;
 }
 
+a{
+  color: #FBFAF5;
+}
 
 code {
   background-color: #FBFAF5;
