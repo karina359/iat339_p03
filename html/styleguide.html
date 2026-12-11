@@ -35,7 +35,7 @@
     <!-- INTERACTIVE ELEMENTS SECTION // -->
     <section id="interactive_elements">
       
-      <div class="h2-styling">
+      <div class="h2-styling element">
         <h2>Interactive Elements</h2>
       </div>
 
@@ -80,36 +80,24 @@
       <section class="element">
         <h3>Image as a Link</h3>
         <h4>CSS selector:</h4>
-        <p>.img-container, .image, .overlay, .text</p>
+        <p>.img-container, .image, .img-link</p>
 
         <h4>Sample code:</h4>
         <code>
-          &lt;div class="img-container"&gt; <br>
+          &lt;div class="img-container"&gt;<br>
             &lt;a href="../html/spotify-studio.html"&gt; <br>
-              &lt;img class="image" 
-                  src="../imgs/spotify-studio/Title.png" 
-                  alt="Photo of Mic"&gt; <br>
-              &lt;div class="overlay"&gt; <br>
-                &lt;div class="text"&gt;to Spotify Studio&lt;/div&gt; <br>
-              &lt;/div&gt; <br>
-           &lt;/a&gt; <br>
-          &lt;/div&gt; <br>
+            &lt;img class="image" src="../imgs/spotify-studio/Title.png" alt="Photo of Mic"&gt;<br>
+            &lt;/a &gt; <br>
+          &lt;/div&gt;
         </code>
+
         <h4>Rendered element:</h4>
 
-         <!-- image as a link to google maps -->
-        <div class="img-container">
-            <a href="../html/spotify-studio.html">
-                <img class="image" 
-                    src="../imgs/spotify-studio/Title.png" 
-                    alt="Photo of Mic">
-                
-                <div class="overlay">
-                    <div class="text">to Spotify Studio</div>
-                </div>
-            </a>
+        <div class="img-container img-link">
+          <a href="../html/spotify-studio.html">
+            <img class="image" src="../imgs/spotify-studio/Title.png" alt="Photo of Mic">
+          </a>
         </div>
-
       </section>
 
 
@@ -121,7 +109,7 @@
     <!-- TEXT ELEMENTS SECTION // -->
     <section id="text_elements">
 
-      <div class="h2-styling">
+      <div class="h2-styling element">
         <h2>Text Elements</h2>
       </div>
 
@@ -200,31 +188,86 @@
     <!-- COMBINED ELEMENTS SECTION // -->
     <section id="combined_elements">
 
-      <div class="h2-styling">
+      <div class="h2-styling element">
         <h2>Combined Elements</h2>
       </div>
 
       <section class="element">
         <h3>Main Navigation</h3>
         <h4>CSS selector:</h4>
-        <p>nav</p>
+        <p>.main-nav</p>
 
         <h4>Sample code:</h4>
         <code> 
-          &lt;a href="../html/index.html"&gt;Home&lt;/a&gt;
-          &lt;a href="../html/about.html"&gt;About&lt;/a&gt;
-          &lt;a href="../html/index.html"&gt;Contact Me&lt;/a&gt;
-          &lt;a href="../html/index.html"&gt;Resume&lt;/a&gt;
+          &lt;nav class="main-nav"&gt; <br>
+          &lt;a href="../html/index.html"&gt;Home&lt;/a&gt;<br>
+          &lt;a href="../html/about.html"&gt;About&lt;/a&gt;<br>
+          &lt;a href="https://ca.linkedin.com/in/karina-kim-815025304"&gt;Contact Me&lt;/a&gt;<br>
+          &lt;a href="https://drive.google.com/file/d/14q6y60hSkbU775LvjwlX28PkKoSZMowm/view?usp=sharing"&gt;Resume&lt;/a&gt;<br>
+          &lt;/nav&gt;
         </code>
         <h4>Rendered element:</h4>
 
 
-        <nav class="main-nav">
-          <a href="../html/index.html">Home</a>
-          <a href="../html/about.html">About</a>
-          <a href="../html/index.html">Contact Me</a>
-          <a href="../html/index.html">Resume</a>
+        <nav class="main-nav">        
+        
+            <a href="../html/index.html">Home</a>
+            <a href="../html/about.html">About Me</a>
+            <a href="https://ca.linkedin.com/in/karina-kim-815025304">Contact Me</a>
+            <a href="https://drive.google.com/file/d/14q6y60hSkbU775LvjwlX28PkKoSZMowm/view?usp=sharing">Resume</a>
+
         </nav>
+
+        
+      </section>
+      <section class="element">
+        <h3>Project Card</h3>
+        <h4>CSS selector:</h4>
+        <p>.project-card, .bg-video, .content, .project-header, .project-description</p>
+
+        <h4>Sample code:</h4>
+        <code> 
+          &lt;div class="project-card"&gt;<br>
+          &lt;a href="../html/spotify-studio.html"&gt;<br>
+          &lt;video class="bg-video" autoplay muted loop playsinline&gt;<br>
+          &lt;source src="../imgs/spotify-studio/home.mp4" type="video/mp4"&gt;<br>
+          &lt;/video&gt;<br>
+          &lt;div class="content"&gt;<br>
+          &lt;div class="project-header"&gt;<br>
+          &lt;img class="logo" src="../imgs/spotify-studio/spotifylogo.png" alt="logo for spotify"&gt;<br>
+          &lt;h2&gt;Spotify Studio&lt;/h2&gt;<br>
+          &lt;/div&gt;<br>
+          &lt;p class="project-description"&gt;<br>
+          Designing a music editing service into Spotify to introduce users to music creation.<br>
+          &lt;/p&gt;<br>
+          &lt;/div&gt;<br>
+          &lt;/a&gt;<br>
+          &lt;/div&gt;
+        </code>
+        <h4>Rendered element:</h4>
+
+
+        <div class="project-card">
+          <a href="../html/spotify-studio.html">
+              
+              <video class="bg-video" autoplay muted loop playsinline>
+                  <source src="../imgs/spotify-studio/home.mp4" type="video/mp4">
+              </video>
+
+              <!-- logo and title -->
+              <div class="content">
+                  <div class="project-header">
+                      <img class="logo" src="../imgs/spotify-studio/spotifylogo.png" alt="logo for spotify">
+                      <h2>Spotify Studio</h2>
+                  </div>
+
+                  <!-- description -->
+                  <p class="project-description">
+                      Designing a music editing service into Spotify to introduce users to music creation.
+                  </p>
+              </div>
+          </a>
+        </div>
 
         
       </section>
@@ -252,9 +295,6 @@
     </section>
 
 
-
-    
-    <!-- // COMBINED ELEMENTS SECTION -->
     <section class="element" id="citations">
       <h2>Citations</h2>
 
