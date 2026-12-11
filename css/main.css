@@ -155,6 +155,9 @@ header{
     flex-direction: column;
     text-align: center;
   }
+  .main-nav{
+    min-width: 55%;
+  }
 }
 /* ***************** navigation header ********************* */
 .main-nav{
@@ -177,7 +180,7 @@ header{
   top: 2rem;
   z-index: 100;
   
-  width: 50%;
+  max-width: 35%;
   margin: 0 auto;
   margin-top: 3rem;
   margin-bottom: 4rem;
