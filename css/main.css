@@ -112,7 +112,12 @@ img {
 }
 
 a{
-  color: #FBFAF5;
+  color: #484848;
+  text-decoration: none;
+}
+
+a:hover{
+  color: #43A0E3;
 }
 
 code {
@@ -237,7 +242,7 @@ footer{
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #afafaf;
+  background-color: #dcdbd7;
   text-align: left;
   padding: 2rem;
   padding-bottom: 6rem;
