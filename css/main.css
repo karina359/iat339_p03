@@ -344,6 +344,8 @@ footer{
   transition-duration: 0.5s;
   
 }
+
+/* using after to add overlay without hindering link https://www.w3schools.com/cssref/sel_after.php */
 .project-card::after {
   content: "";
   position: absolute;
@@ -357,7 +359,7 @@ footer{
     rgba(0, 0, 0, 0.85) 100%
   );
 }
-.project-card > a {
+.project-card a {
   text-decoration: none;
 }
 
