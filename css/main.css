@@ -276,7 +276,6 @@ footer{
 /* ******************** image *********************** */
 
 /* different hover and focus state styling to the image as a link. */
-/* reference: https://www.w3schools.com/css/css3_images_hover.asp*/
 
 /* Image container */
 .img-container {
@@ -465,11 +464,9 @@ footer{
 }
 
 /* different hover and focus state styling to the image as a link. */
-/*styleing source: https://www.w3schools.com/css/tryit.asp?filename=trycss_css_image_overlay_opacity  */
 
 .image-link {
   display: inline-block;
-  background-color: rgb(255, 108, 7);
   width: 10rem;
   max-width: 100%;
 }
